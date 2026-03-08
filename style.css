@@ -1,0 +1,15 @@
+body{
+   text-align: center; 
+    font-family: "Bitcount Grid Double Ink", system-ui;
+    background: #9ce0b5;
+}
+@media screen and (min-width : 576px){
+    body{
+        background-color: rgb(156, 221, 247);
+    }
+}
+@media screen and (min-width : 768px){
+    body{
+        background-color: rgb(246, 247, 156);
+    }
+}
